@@ -24,7 +24,7 @@ npm test
 ```
 
 ## Solitaire
-
+![image](https://github.com/cfulks73/cards/blob/socket/solitaire.PNG)
 
 
  
