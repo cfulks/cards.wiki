@@ -3,5 +3,28 @@ For our capstone project, we implemented two card games that use the standard 52
 
 To run the project locally, clone the git repo into a working directory of choice or download the .zip files. 
 
+## Setup
+
+To download the dependencies:
+
+```
+npm install
+```
+
+To run the server:
+
+```
+npm start
+```
+
+To run the tests:
+
+```
+npm test
+```
+
+## Solitaire
+
+
 
  
