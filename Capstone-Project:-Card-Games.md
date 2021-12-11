@@ -25,7 +25,7 @@ npm test
 
 ## Solitaire
 ![image](https://github.com/cfulks73/cards/blob/socket/solitaire.PNG)
-Some of the functionalities in Solitaire include a stopwatch, a scoreboard, and a moves count. The design of the game is simple and users can click and drag cards around the screen. 
+Some of the functionalities in Solitaire include a stopwatch, a scoreboard, and a moves count. The design of the game is simple and users can click and drag cards around the screen. Clicking the draw pile will draw 3 cards at once. Users can place their aces in whichever of the four winning piles as they choose. 
 
 ## Blackjack
 
