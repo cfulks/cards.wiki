@@ -1,0 +1,7 @@
+# Card Games Development
+For our capstone project, we implemented two card games that use the standard 52-card pack: Solitaire and Blackjack. The technologies used in this project are HTML, CSS, JavaScript, React, and Socket.io. Tests were also written for this project to test functionality and ensure there are no lingering bugs. 
+
+To run the project locally, clone the git repo into a working directory of choice or download the .zip files. 
+
+
+ 
