@@ -25,23 +25,31 @@ npm test
 
 ## Solitaire
 ![image](https://github.com/cfulks73/cards/blob/socket/solitaire.PNG)
+
 Some of the functionalities in Solitaire include a stopwatch, a scoreboard, and a moves count. The design of the game is simple and users can click and drag cards around the screen. Clicking the draw pile will draw 3 cards at once. Users can place their aces in whichever of the four winning piles as they choose. 
 
 ## Multiplayer
 For Blackjack, we implemented a multiplayer game that allows players to set up their own private game using a passcode. When players decide to play blackjack, they will encounter a menu. 
+
 ![image](https://github.com/cfulks73/cards/blob/socket/join.PNG)
 
 Below is the menu after clicking the 'Create a new game' prompt:
+
 ![image](https://github.com/cfulks73/cards/blob/socket/create.PNG)
 
 Below is the menu after clicking the 'Join game by code' prompt:
+
 ![image](https://github.com/cfulks73/cards/blob/socket/code.PNG)
 
 If users choose not to play on a private server, the main server is available to join. Below is the confirmation menu after users click the 'Join main room' prompt:
+
 ![image](https://github.com/cfulks73/cards/blob/socket/main.PNG)
 
 ## Blackjack
 ![image](https://github.com/cfulks73/cards/blob/socket/blackjack.PNG)
+
 In Blackjack, users have a bank menu in which they can make bets by clicking on the pokerchips. Users can also choose game options such as 'Hit', 'Stand', and 'Double X2' where they can double down on their bets. Users can only see their own cards and one of the dealer's cards, other users' cards are hidden and users only know how many other users there are as well as the bets made by other users. 
  
 ![image](https://github.com/cfulks73/cards/blob/socket/blackjack2.PNG)
+
+The bank menu can be minimized by clicking on it. 
