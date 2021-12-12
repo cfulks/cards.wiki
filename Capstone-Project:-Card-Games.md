@@ -44,3 +44,4 @@ If users choose not to play on a private server, the main server is available to
 ![image](https://github.com/cfulks73/cards/blob/socket/blackjack.PNG)
 In Blackjack, users have a bank menu in which they can make bets by clicking on the pokerchips. Users can also choose game options such as 'Hit', 'Stand', and 'Double X2' where they can double down on their bets. Users can only see their own cards and one of the dealer's cards, other users' cards are hidden and users only know how many other users there are as well as the bets made by other users. 
  
+![image](https://github.com/cfulks73/cards/blob/socket/blackjack2.PNG)
